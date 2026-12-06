@@ -1,3 +1,5 @@
+# Lista 05 — Questões teóricas
+
 1. Métodos default e static nas interfaces (Java 8)
 A partir do Java 8, deu para colocar métodos com corpo nas interfaces usando `default` ou `static`. 
 - O `default` é muito útil para adicionar métodos novos em uma interface sem quebrar o código das classes antigas que já a implementavam. 

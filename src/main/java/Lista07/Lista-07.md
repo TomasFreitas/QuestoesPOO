@@ -1,3 +1,5 @@
+# Lista 07 — Questões teóricas
+
 1. Hierarquia das exceções em Java
 No topo de tudo fica a classe `Throwable`, de onde saem dois ramos principais: `Exception` e `Error`.
 - `Throwable`: É a superclasse de qualquer coisa que possa ser lançada ou capturada como erro/exceção em Java.

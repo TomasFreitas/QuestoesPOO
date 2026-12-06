@@ -1,3 +1,5 @@
+package Lista07;
+
 public class EncadeamentoExcecao {
 
     public static void lerConfiguracao() throws Exception {

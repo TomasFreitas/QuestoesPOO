@@ -1,3 +1,5 @@
+# Lista 06 — Questões teóricas
+
 1. Java Collections Framework e Arrays
 O Collections Framework é uma arquitetura unificada em Java para representar e manipular grupos de objetos (coleções). 
 Principais benefícios sobre arrays: 

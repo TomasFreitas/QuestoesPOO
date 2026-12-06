@@ -1,3 +1,5 @@
+package Lista05;
+
 interface AparelhoTelefonico {
     void ligar();
     void atender();
